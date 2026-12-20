@@ -66,36 +66,6 @@ We develop and maintain a growing portfolio of digital products and technology i
 | **Texit**                  | Messaging text, calls and share your stories                            |
 | **HillBoard**              | Digital notice and information platform Northeast India.                |
 
-## 🎮 Gaming & Interactive Entertainment
-
-We see gaming as a powerful combination of technology, creativity, storytelling, and entertainment.
-
-Our gaming initiatives explore:
-
-- Adventure and role-playing games.
-- Simulation and strategy games.
-- Casual and educational games.
-- Interactive storytelling.
-- Cultural and folklore-inspired experiences.
-- Experimental gaming technologies.
-
-We aim to create original gaming experiences for audiences in India and internationally.
-
-## 🧪 Research & Innovation
-
-Through Hillscripts Labs, we explore emerging technologies and experimental ideas.
-
-Our research interests include:
-
-- Artificial intelligence and machine learning.
-- Operating systems and kernel engineering.
-- Programming languages and developer tools.
-- Robotics and automation.
-- Internet of Things.
-- Augmented and virtual reality.
-- Cloud computing and distributed systems.
-- Game engines and interactive technologies.
-
 ## 🛠️ Technology Stack
 
 Our development ecosystem includes technologies such as:
