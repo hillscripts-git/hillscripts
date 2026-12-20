@@ -161,14 +161,3 @@ Check individual repositories for their contribution guidelines and licensing te
 📍 **Location:** Shillong, Meghalaya, India
 
 ---
-
-\<p align="center">
-&#x20; \<strong>HILLSCRIPTS™\</strong>\<br/>
-&#x20; Technology · Innovation · Creativity · Entertainment
-&#x20; \<br/>\<br/>
-&#x20; \<strong>Building Technology. Creating Possibilities.\</strong>
-\</p>
-
-\<p align="center">
-&#x20; © 2026 Hillscripts™. All rights reserved.
-\</p>
