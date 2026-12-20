@@ -8,7 +8,7 @@ We build software, digital platforms, artificial intelligence solutions, games, 
 
 Our ambition is to build technology originating from Northeast India for India and the world.
 
-\<p align="center">   \<strong>BUILD. INNOVATE. CREATE. INSPIRE.\</strong> \</p>
+## BUILD. INNOVATE. CREATE. INSPIRE.
 
 ---
 
