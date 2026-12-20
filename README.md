@@ -156,7 +156,7 @@ Check individual repositories for their contribution guidelines and licensing te
 
 📸 **Instagram:** [https://instagram.com/hillscripts](https://instagram.com/hillscripts)
 
-📧 **Email:** [contact-us@hillscripts.com](mailto\:hillscripts.assist@gmail.com)
+📧 **Email:** [@contact-us](mailto\:hillscripts.assist@gmail.com)
 
 📍 **Location:** Shillong, Meghalaya, India
 
