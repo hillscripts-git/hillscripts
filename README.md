@@ -2,7 +2,7 @@
 
 ### Building Technology. Creating Possibilities.
 
-**Hillscripts™** is an independent technology and innovation company headquartered in Shillong, Meghalaya, India.
+**Hillscripts™** is an open sources independent technology and innovation company headquartered in Shillong, Meghalaya, India.
 
 We build software, digital platforms, artificial intelligence solutions, games, operating systems, and innovative technologies designed to solve real-world problems and create meaningful digital experiences.
 
