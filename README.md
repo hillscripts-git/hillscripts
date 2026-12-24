@@ -64,7 +64,7 @@ We develop and maintain a growing portfolio of digital products and technology i
 | **BibleVerse**             | Multilingual Bible reading and study platform.                          |
 | **HillsAI**                | AI-powered applications and intelligent tools.                          |
 | **Texit**                  | Messaging text, calls and share your stories                            |
-| **HillBoard**              | Digital notice and information platform Northeast India.                |
+| **HillsBoard**             | Digital notice and information platform Northeast India.                |
 
 ## 🛠️ Technology Stack
 
