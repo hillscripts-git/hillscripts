@@ -12,7 +12,7 @@ Our mission is to build technology from Northeast India for India and the world.
 
 ---
 
-## 🌐 What is Hillscripts?
+## 🌐 Who are Hillscripts?
 
 We believe technology is more than code. It is a foundation for innovation, creativity, empowerment, and progress.
 
