@@ -10,8 +10,6 @@ Our ambition is to build technology originating from Northeast India for India a
 
 ## BUILD. INNOVATE. CREATE. INSPIRE.
 
----
-
 ## 🌐 About Hillscripts
 
 We believe technology is more than code. It is a tool for innovation, creativity, empowerment, and progress.
