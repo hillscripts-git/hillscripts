@@ -141,8 +141,8 @@ Please check individual repositories for contribution guidelines, licensing and 
 
 | Platform | Link |
 |---|---|
-| 🌐 Website | https://hillscripts.com |
-| 💻 GitHub | https://github.com/hillscripts |
-| 📸 Instagram | https://instagram.com/hillscripts |
-| 📧 Email | hillscripts.assist@gmail.com |
+| 🌐 Website | [hillscripts.com](https://hillscripts-cu9e.zai-ai.site) |
+| 💻 GitHub | [github.com](https://github.com/hillscripts-git) |
+| 📸 Instagram | [hillscripts](https://instagram.com/hillscripts) |
+| 📧 Email | [@contact-us](mailto\:hillscripts.assist@gmail.com) |
 | 📍 Headquarters | Shillong, Meghalaya, India |
