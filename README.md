@@ -64,7 +64,7 @@ We are building a growing ecosystem of technology products designed to serve ind
 | **WhatMe Bharat** | Video-sharing and social content platform. |
 | **Artsman Studio** | Creative marketplace for artists and digital creators. |
 | **EduAid** | Digital education, tutoring and learning platform. |
-| **BibleVerse** | Multilingual Bible reading and study platform. |
+| **[BibleVerse](https://github.com/hillscripts-git/Bibleverse)** | Multilingual Bible reading and study platform. |
 | **HillsAI** | AI-powered applications and intelligent tools. |
 | **Hillscripts Vox** | Speech technology and regional language voice AI. |
 | **Texit** | Messaging, voice calls and social storytelling platform. |
