@@ -32,7 +32,7 @@ Our areas of innovation include:
 - 🎨 Creative technology and digital media.
 - 🔬 Research and emerging technologies.
 
-## 🚀 Our Business Divisions
+## 🚀 Our Divisions
 
 Hillscripts operates through specialised technology divisions, each focused on a particular area of innovation and development.
 
@@ -146,17 +146,3 @@ Please check individual repositories for contribution guidelines, licensing and 
 | 📸 Instagram | https://instagram.com/hillscripts |
 | 📧 Email | hillscripts.assist@gmail.com |
 | 📍 Headquarters | Shillong, Meghalaya, India |
-
----
-
-<div align="center">
-
-### HILLSCRIPTS™
-
-**BUILD. INNOVATE. CREATE. INSPIRE.**
-
-*Building technology. Creating possibilities.*
-
-**© 2026 Hillscripts™. All rights reserved.**
-
-</div>
